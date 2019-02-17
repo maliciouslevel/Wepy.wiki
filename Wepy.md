@@ -1,0 +1,1 @@
+Wepy es un script sencillo que recoge información directamente de la API de [OpenWeather](https://openweathermap.org), le da un formato y la muestra directamente en una consola de comandos.
